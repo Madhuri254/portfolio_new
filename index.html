@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madhuri K | Future-Ready Portfolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;500;800&family=Syne:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="canvas-container" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none;"></div>
+
+    
+<div id="magic-cursor"></div>
+    <div id="overlay" onclick="this.style.display='none'"><img id="overlay-img" src="assets/madhu1.png"></div>
+    <header>
+        <button onclick="navTo('home')">Home</button>
+        <button onclick="navTo('about')">About</button>
+        <button onclick="navTo('edu')">Education</button>
+        <button onclick="navTo('skills')">Skills</button>
+        <button onclick="navTo('certs')">Certifications</button>
+        <button onclick="navTo('proj')">Project</button>
+        <button onclick="navTo('contact')">Contact</button>
+    </header>
+
+    <div class="wrapper">
+        <section id="home" class="is-visible">
+            <div class="hero">
+                <div class="profile-container">
+                    <div class="profile-3d-card" data-tilt>
+                        <img src="assets/madhu1.png" alt="Madhuri K">
+                    </div>
+                    <div class="social-sparkle" data-aos="zoom-in">
+                        <a href="https://github.com/Madhuri254" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/madhuri-k-81b2a0401?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://instagram.com/madhuri_k_shaiva_143" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://wa.me/6361971154" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="intro-side">
+                    <h2 style="color: var(--pista-accent); letter-spacing: 5px; font-size: 0.8rem; margin-bottom: 10px;">WELCOME WORLD</h2>
+                    <h1>I'm Madhuri K</h1>
+                    <p>MCA student passionate about modern web development and UI/UX development.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2 class="section-header">About</h2>
+            <div class="glass-card">
+                <p style="font-size: 1.3rem; line-height: 1.8;">
+                    “I am an MCA student with a strong interest in software development and emerging technologies. I have a good understanding of programming languages like C programming, Python, AI & ML, and web development basics. I am passionate about building efficient solutions and continuously improving my technical skills.”
+                </p>
+            </div>
+        </section>
+
+        <section id="edu">
+            <h2 class="section-header">Education</h2>
+            <div class="glass-card">
+                <div class="edu-item">
+                    <h4>Master of Computer Application (Pursuing)</h4>
+                    <p>MIT Thandavapura College, Mysore</p>
+                </div>
+                <div class="edu-item">
+                    <h4>Bachelor of Computer Application</h4>
+                    <p>Maharani's Science College For Women, Mysore</p>
+                </div>
+                <div class="edu-item">
+                    <h4>PUC</h4>
+                    <p>JSS College For Women Saraswatipuram, Mysore</p>
+                </div>
+                <div class="edu-item">
+                    <h4>SSLC</h4>
+                    <p>Sri Lakshmana Theertha Vidya Samaste Hanagodu, Hunsur (Tq)</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2 class="section-header">Skills</h2>
+            <div class="skills-container">
+                <div class="skill-row">
+                    <h3>Programming</h3>
+                    <div class="skill-grid">
+                        <div class="skill-box" data-tilt><img src="https://cdn-icons-png.flaticon.com/512/3665/3665923.png"><h4>C Programming</h4></div>
+                        <div class="skill-box" data-tilt><img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png"><h4>Python</h4></div>
+                                            </div>
+                </div>
+                <div class="skill-row">
+                    <h3>Web & UX</h3>
+                    <div class="skill-grid">
+                        <div class="skill-box" data-tilt><img src="https://cdn-icons-png.flaticon.com/512/1051/1051277.png"><h4> HTML </h4></div>
+                        <div class="skill-box" data-tilt><img src="  https://pplx-res.cloudinary.com/image/upload/pplx_search_images/61903bc950fa35bf5502bf6690719813faee225d.jpg  "><h4>CSS</h4></div>
+                        <div class="skill-box" data-tilt><img src="  https://pplx-res.cloudinary.com/image/upload/pplx_search_images/02e1af4c85efff4d33896c92e045f90c2b169880.jpg "><h4>JavaScript</h4></div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="certs">
+            <h2 class="section-header">Certifications</h2>
+            <div class="glass-card" style="display: flex; flex-direction: column; gap: 15px;">
+                <h3> [CLICK TITLE TO VIEW IMAGE] </h3>  <br>
+                <button onclick="popCert('assets/auiux.jpeg')" style="text-align: left; background: none; border: none; font-size: 1.1rem; cursor: pointer; color: var(--pista-deep); font-weight: 600;">* UI/UX development at Rankbook Software solutions </button>
+                <button onclick="popCert('assets/mpro.jpeg')" style="text-align: left; background: none; border: none; font-size: 1.1rem; cursor: pointer; color: var(--pista-deep); font-weight: 600;">* Problem solving and process controls</button>
+                <button onclick="popCert('assets/mcom.jpeg')" style="text-align: left; background: none; border: none; font-size: 1.1rem; cursor: pointer; color: var(--pista-deep); font-weight: 600;">* Communication and personality dynamics</button>
+                <button onclick="popCert('assets/mai.jpeg')" style="text-align: left; background: none; border: none; font-size: 1.1rem; cursor: pointer; color: var(--pista-deep); font-weight: 600;">* Artificial intelligence fundamentals</button>
+                <button onclick="popCert('assets/mdigi.jpeg')" style="text-align: left; background: none; border: none; font-size: 1.1rem; cursor: pointer; color: var(--pista-deep); font-weight: 600;">* Digital productivity with AI</button>
+            </div>
+        </section>
+
+        <section id="proj">
+            <h2 class="section-header">Featured Project</h2>
+            <div class="glass-card" style="padding: 0; overflow: hidden;">
+                <div class="project-display">
+                    <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80&w=1200&h=600" alt="Fraud Detection">
+                </div>
+                <div style="padding: 30px;">
+                    <h3>Online Payment Fraud Detection using ML</h3>
+                    <p style="margin-top: 10px; opacity: 0.7;">An advanced security project utilizing computer vision and predictive analytics to identify fraudulent digital transactions.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 class="section-header" style="text-align: center;">Get In Touch</h2>
+            <div class="contact-flex">
+                <a href="tel:6361971154" class="contact-link">
+                    <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.24.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    6361971154
+                </a>
+                <a href="mailto:madhurik1114@gmail.com" class="contact-link">
+                    <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                    [madhurik1114@gmail.com]
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.2/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
